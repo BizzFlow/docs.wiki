@@ -4,6 +4,7 @@ Welcome to the BizzFlow wiki!
 
 * https://us-east-1.console.aws.amazon.com/acm/home?region=us-east-1#/certificates/list
 * https://www.serverless.com/blog/serverless-api-gateway-domain
+* https://www.serverless.com/blog/api-gateway-multiple-services/
 
 # References
 
