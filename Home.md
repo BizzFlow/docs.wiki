@@ -14,3 +14,7 @@ Welcome to the BizzFlow wiki!
 * https://itnext.io/exploring-an-openapi-swagger-first-approach-to-serverless-development-on-aws-d19f0e9ca257
 * https://towardsaws.com/4-api-gateway-serverless-authentication-techniques-3767fc0968bd
 * https://levelup.gitconnected.com/creating-a-simple-serverless-application-using-typescript-and-aws-part-2-2f9192717015
+
+# AWS Tags
+
+[AWS Tags](AWS-Serverless-Tags)
